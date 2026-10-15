@@ -6,15 +6,17 @@
 
 I work on software products for teams: understanding a problem, choosing what to improve, defining how it should work, and checking whether the result is useful. This portfolio makes those decisions visible through fifteen interactive demos, case studies and product requirements documents (PRDs).
 
-**My contribution:** product problem framing, prioritization and tradeoffs, requirements and workflows, fictional sample-data design, success criteria, and evaluation. AI tools assisted with implementation and verification. The product decisions, requirements and evidence are the basis for reviewing my work.
+**My contribution:** product problem framing, prioritization and tradeoffs, requirements and workflows, fictional sample-data design, success criteria, and evaluation. AI tools assisted with drafting, implementation and verification. The product decisions, requirements and evidence are the basis for reviewing my work. Each demo has deliberately narrow scope so a reviewer can inspect the choice, its cost and what would change the direction.
 
-## Start with a simple example
+## Start with the experience most relevant to your role
 
-- [First Mile](https://mvahedi2020.github.io/First-Mile/): try one fictional customer-question route before setting up a team.
-- [Task Assistant](https://mvahedi2020.github.io/Asana-Agent/): ask about tasks, preview a change and cancel it before anything is updated.
-- [Launch Control](https://mvahedi2020.github.io/Launch-Control/): find what blocks a practice launch and see why it needs a fresh decision.
+My background spans recommendation and onboarding work at Oracle, enterprise search and asset review at 5th Kind, mobile growth and packaging at Mabrosi, and program delivery at Raytheon. These demos are independent fictional exercises in those product decisions. Each case study explains the connection and a question that could challenge the chosen approach.
 
-All demos use fictional records and run in your browser. The walkthroughs give exact steps and expected results.
+- **AI product judgment:** [Relevance Studio case study](https://mvahedi2020.github.io/Relevance-Studio/docs/product/Case_Study.html) — decide when a recommendation is useful enough to show and when to admit there is no fit. [Try it](https://mvahedi2020.github.io/Relevance-Studio/).
+- **Discovery and search:** [Findability Lab case study](https://mvahedi2020.github.io/Findability-Lab/docs/product/Case_Study.html) — distinguish missing metadata from a search-policy problem before investing in a more complex solution. [Try it](https://mvahedi2020.github.io/Findability-Lab/).
+- **Program leadership:** [Program Atlas case study](https://mvahedi2020.github.io/Program-Atlas/docs/product/Case_Study.html) — explain the impact of a delay, compare recovery costs and identify who must accept the remaining risk. [Try it](https://mvahedi2020.github.io/Program-Atlas/).
+
+For a quick onboarding example, [First Mile](https://mvahedi2020.github.io/First-Mile/) demonstrates value before complete setup. All demos use fictional records and run in your browser. The walkthroughs give exact steps and expected results.
 
 ## Explore all fifteen product decisions
 
