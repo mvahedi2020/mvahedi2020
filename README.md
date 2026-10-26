@@ -40,13 +40,11 @@ You can review the portfolio without reading code. Start with a project’s case
 | [Resource Radar](https://mvahedi2020.github.io/Resource-Radar/docs/product/Case_Study.html) | Make time constraints visible while leaving scope and staffing decisions with the team. | [PRD](https://mvahedi2020.github.io/Resource-Radar/docs/product/PRD.html) · [Sample walkthrough](https://mvahedi2020.github.io/Resource-Radar/docs/product/Sample%20Walkthrough.html) | [Compare allocations](https://mvahedi2020.github.io/Resource-Radar/) |
 | [Launch Control](https://mvahedi2020.github.io/Launch-Control/docs/product/Case_Study.html) | Require named owners and evidence for readiness, then renew the decision when conditions change. | [PRD](https://mvahedi2020.github.io/Launch-Control/docs/product/PRD.html) · [Sample walkthrough](https://mvahedi2020.github.io/Launch-Control/docs/product/Sample%20Walkthrough.html) | [Review launch readiness](https://mvahedi2020.github.io/Launch-Control/) |
 
-For Evaluation/Evidence, start with **Experiment Verdict**; for Value Realization, start with **Outcome Ledger**. For Lifecycle/Growth, start with **Return Path**; for Enterprise/Account Strategy, start with **Renewal Compass**. For Search/Metadata, start with **Findability Lab**; for Packaging/Monetization, start with **Package Forge**. **Relevance Studio** covers AI/Relevance, and **Review Room** covers Enterprise/Collaboration. **First Mile** covers Product/Growth, and **Program Atlas** covers Program/Value. **Feedback Nexus** shows evidence-based prioritization, while **Task Assistant** shows confirmation and recovery boundaries. The walkthroughs use exact sample inputs and observable results; they are product tutorials, not claims of customer validation.
-
 ## Why these projects belong together
 
 The portfolio connects product discovery, onboarding, AI and search policy, enterprise content review, packaging, lifecycle engagement, account strategy, experiment evaluation, benefit evidence, and program delivery. Each case makes a distinct decision inspectable through requirements, a working sample, and recovery.
 
-Northstar gives the examples a consistent fictional setting, but the apps are independent: a shortlisted feedback item does not create an Asana task, change a staffing plan, or approve a launch. Each demo makes one decision and its limits inspectable. Together they show how I define useful scope, preserve human judgment, and decide what evidence is missing before investing further.
+Northstar gives the examples a consistent fictional setting, but the apps are independent: a shortlisted feedback item does not create a task, change a staffing plan, or approve a launch. Each demo makes one decision and its limits inspectable. Together they show how I define useful scope, preserve human judgment, and decide what evidence is missing before investing further.
 
 ## Questions before the next investment
 
