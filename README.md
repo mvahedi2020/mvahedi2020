@@ -9,7 +9,7 @@ I turn hard customer problems into clear product choices and dependable delivery
 - **Oracle:** led an ML course recommender from zero to 15 universities and $8M–$10M a year in revenue.
 - **5th Kind:** saved a $3M renewal between two major studios and made enterprise search 2× faster.
 - **Raytheon:** delivered a $2.5M emergency-response platform on schedule and within budget.
-- **Independent:** designed and built an agentic AI commerce platform with AI coding tools: 50+ agent workflows, rules in code, and human approval for anything irreversible.
+- **Independent:** designed and built an agentic AI commerce platform with AI coding tools: about 50 agent workflows, rules in code, and human approval for anything irreversible.
 
 ## Fifteen product demos
 
