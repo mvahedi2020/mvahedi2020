@@ -22,4 +22,4 @@ Four working demos live on my portfolio. Each one puts you inside a product or p
 | **Launch Path** · Program delivery | Can a launch still make its date when one late item sits at the start of the critical path? | [Open](https://mo-vahedi-portfolio.vercel.app/demos/launch-path/) |
 | **Velkaro** · Agentic AI system | How much to hand to agents, and where a person has to stay in the loop. | [Open](https://mo-vahedi-portfolio.vercel.app/velkaro/) |
 
-I owned the product side of each one: the problem, the trade-offs, and the workflow. The companies, people, and numbers in the demos are sample data, and everything runs in your browser.
+I owned the product side of each one: the problem, the trade-offs, and the workflow. Velkaro's sourcing counts are real data from a full run in June 2026 (27,569 products checked, 529 picked). The other three demos use sample data. Everything runs in your browser.
